@@ -1,6 +1,6 @@
 ---
 name: my-tax-file-organizer
-description: Organise, rename, classify, and move Malaysia personal tax filing documents in a workspace. Use when Codex needs to clean up a Malaysia tax folder, standardise filenames, sort files into the right folders without overwriting, or process filing evidence such as insurance receipts and statements, EA or EC forms, payslips, receipts, images, and supporting tax documents.
+description: Organise and rename Malaysia personal tax documents in a workspace. Use when a tax filing folder needs cleanup, filenames need standardising, or documents need to be sorted without overwriting files.
 ---
 
 # MY Tax File Organizer

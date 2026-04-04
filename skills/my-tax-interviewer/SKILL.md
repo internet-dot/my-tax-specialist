@@ -1,6 +1,6 @@
 ---
 name: my-tax-interviewer
-description: Refresh taxpayer memory and run discovery for Malaysia personal income tax filing. Use when Codex needs to load or update `taxpayer_profile.json`, review what changed since the prior year of assessment, probe document completeness, infer likely relief buckets, identify missing documents, clarify ambiguous receipts or statements, batch unresolved user questions, and write `agent_artifacts/my_tax_interview.json` for `$my-tax-preparer`.
+description: Run discovery for Malaysia personal income tax filing. Use when taxpayer context needs refreshing, missing or ambiguous information needs to be identified, or an interview handoff needs to be prepared before tax computation.
 ---
 
 # MY Tax Interviewer

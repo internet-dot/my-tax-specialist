@@ -1,6 +1,6 @@
 ---
 name: my-tax-return-mapper
-description: Map a Malaysia personal income tax workpaper to the latest corresponding return form and produce a user-facing filling guide. Use when Codex needs to consume `agent_artifacts/my_tax_workpaper.json`, detect the current YA and form family, fetch the latest official LHDN or HASiL form guidance first, fall back to reputable popular Malaysian sources only when official form pages or layout are unavailable, preserve official field order, and write `agent_artifacts/my_tax_return_guide.json` in a table, checklist, or user-described format.
+description: Map a Malaysia personal income tax workpaper to the current return form and produce a user-facing filing guide. Use when a completed workpaper needs to be turned into a form-ordered manual entry guide.
 ---
 
 # MY Tax Return Mapper

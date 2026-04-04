@@ -1,6 +1,6 @@
 ---
 name: my-tax-preparer
-description: Prepare Malaysia personal income tax workpapers from evidence that has already gone through profile refresh and discovery. Use when Codex needs to consume `taxpayer_profile.json`, `agent_artifacts/my_tax_interview.json`, and workspace documents such as EA or EC forms, payslips, receipts, insurance statements, MSS or BE-related files, then validate evidence, apply official rules, compute draft filing positions, map values to e-Filing fields, and write `agent_artifacts/my_tax_workpaper.json`.
+description: Prepare Malaysia personal income tax workpapers from validated evidence. Use when interview output and supporting documents are ready for rule-based review, evidence reconciliation, and draft filing computation.
 ---
 
 # MY Tax Preparer
