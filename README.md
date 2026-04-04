@@ -87,6 +87,8 @@ git clone https://github.com/exglade/my-tax-specialist.git
 - `Organize my Malaysia tax filing workspace.`
 - `Help me prepare my personal tax return step by step.`
 - `Review my tax information like a human tax specialist and tell me what is missing.`
+- `Turn my tax workpaper into a filing guide.`
+- `Help me from organizing my tax documents all the way to a filing guide.`
 
 ## Security
 
