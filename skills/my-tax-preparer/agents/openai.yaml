@@ -1,0 +1,4 @@
+interface:
+  display_name: "MY Tax Preparer"
+  short_description: "Prepare Malaysia tax workpapers"
+  default_prompt: "Use $my-tax-preparer to consume taxpayer_profile.json and agent_artifacts/my_tax_interview.json, then reconcile the evidence and write agent_artifacts/my_tax_workpaper.json."

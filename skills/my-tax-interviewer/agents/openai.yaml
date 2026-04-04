@@ -1,0 +1,4 @@
+interface:
+  display_name: "MY Tax Interviewer"
+  short_description: "Discover Malaysia tax filing gaps"
+  default_prompt: "Use $my-tax-interviewer to refresh the taxpayer profile, run the discovery pass, and write agent_artifacts/my_tax_interview.json."

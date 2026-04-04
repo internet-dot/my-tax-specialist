@@ -1,0 +1,30 @@
+{
+  "name": "my-tax-specialist",
+  "owner": {
+    "name": "Cheng Kai Sheng"
+  },
+  "metadata": {
+    "description": "Malaysia personal tax filing plugins",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "my-tax-specialist",
+      "source": "./",
+      "description": "Malaysia tax specialist for filing personal tax returns.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Cheng Kai Sheng"
+      },
+      "repository": "https://github.com/exglade/my-tax-specialist",
+      "license": "MIT",
+      "keywords": [
+        "malaysia-tax",
+        "income-tax",
+        "lhdn",
+        "workflow"
+      ],
+      "category": "Productivity"
+    }
+  ]
+}

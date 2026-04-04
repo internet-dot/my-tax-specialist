@@ -1,0 +1,20 @@
+{
+  "name": "my-tax-specialist",
+  "interface": {
+    "displayName": "MY Tax Specialist"
+  },
+  "plugins": [
+    {
+      "name": "my-tax-specialist",
+      "source": {
+        "source": "local",
+        "path": "../.."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

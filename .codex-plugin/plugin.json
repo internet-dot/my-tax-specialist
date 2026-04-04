@@ -1,0 +1,32 @@
+{
+  "name": "my-tax-specialist",
+  "version": "0.1.0",
+  "description": "Malaysia tax specialist for filing personal tax returns.",
+  "author": {
+    "name": "Cheng Kai Sheng"
+  },
+  "license": "MIT",
+  "keywords": [
+    "malaysia-tax",
+    "income-tax",
+    "lhdn",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MY Tax Specialist",
+    "shortDescription": "Malaysia personal tax filing specialist",
+    "longDescription": "A Malaysia tax specialist for guided personal tax filing workflows. It is not a professional tax agent, so validate important details and use it at your own risk.",
+    "developerName": "Cheng Kai Sheng",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Organize my Malaysia tax filing workspace.",
+      "Prepare a Malaysia tax workpaper from my repo.",
+      "Map my tax workpaper to the return form."
+    ],
+    "brandColor": "#0F766E"
+  }
+}
